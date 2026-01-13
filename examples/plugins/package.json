@@ -1,0 +1,35 @@
+{
+  "name": "@vitessce/example-plugins",
+  "private": true,
+  "version": "3.8.10",
+  "author": "HIDIVE Lab at HMS",
+  "homepage": "http://vitessce.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vitessce/vitessce.git"
+  },
+  "license": "MIT",
+  "main": "dist-tsc/index.js",
+  "files": [
+    "dist-tsc",
+    "src"
+  ],
+  "scripts": {},
+  "dependencies": {
+    "@vitessce/styles": "workspace:*",
+    "@vitessce/abstract": "workspace:*",
+    "@vitessce/error": "workspace:*",
+    "@vitessce/constants": "workspace:*",
+    "@vitessce/json": "workspace:*",
+    "@vitessce/plugins": "workspace:*",
+    "@vitessce/schemas": "workspace:*",
+    "@vitessce/vit-s": "workspace:*",
+    "lodash-es": "catalog:"
+  },
+  "devDependencies": {
+    "react": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  }
+}
