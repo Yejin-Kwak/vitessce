@@ -1,8 +1,10 @@
 node_modules/
-dist/
 dist-root/
 dist-versioned/
-dist-tsc/
+
+# Keep dist for npm install from github
+# dist/
+# dist-tsc/
 .pnpm-debug.log
 .DS_Store
 package-lock.json
